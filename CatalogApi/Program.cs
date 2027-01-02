@@ -11,6 +11,7 @@ builder.Services.AddDbContext<CatalogDbContext>(o =>
 builder.Services.AddScoped<IProductService, IProductService>();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+builder.Services.AddSingleton<IProductService, IProductService>();
 
 var app = builder.Build();
 
